@@ -17,7 +17,7 @@ const instrumentSerif = Instrument_Serif({
   style: ["normal", "italic"],
 });
 
-const title = "BirthWeather";
+const title = "My First Day";
 const description = "Le ciel du jour de votre naissance.";
 
 export const metadata: Metadata = {
